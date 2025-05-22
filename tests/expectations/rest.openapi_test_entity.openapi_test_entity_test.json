@@ -18,7 +18,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Number (integer)"
                     },
                     "maxItems": 1
                 },
@@ -36,7 +37,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "UUID"
                     },
                     "maxItems": 1
                 },
@@ -53,7 +55,8 @@
                         },
                         "required": [
                             "target_id"
-                        ]
+                        ],
+                        "title": "Entity reference"
                     },
                     "minItems": 1,
                     "maxItems": 1
@@ -73,7 +76,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Text (plain)"
                     },
                     "default": [
                         {
@@ -116,7 +120,8 @@
                                 },
                                 "required": [
                                     "value"
-                                ]
+                                ],
+                                "title": "Text (formatted)"
                             },
                             "maxItems": 1
                         }
@@ -267,9 +272,6 @@
                     }
                 ],
                 "responses": {
-                    "201": {
-                        "description": "Entity deleted"
-                    },
                     "400": {
                         "description": "Bad request",
                         "schema": {
@@ -293,6 +295,9 @@
                                 }
                             }
                         }
+                    },
+                    "204": {
+                        "description": "Entity deleted"
                     }
                 },
                 "summary": "Delete a OpenApi Test Entity",

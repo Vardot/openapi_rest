@@ -19,7 +19,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Number (integer)"
                     },
                     "maxItems": 1
                 },
@@ -38,7 +39,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "UUID"
                     },
                     "maxItems": 1
                 },
@@ -55,7 +57,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Number (integer)"
                     },
                     "maxItems": 1
                 },
@@ -73,7 +76,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Language"
                     },
                     "maxItems": 1
                 },
@@ -91,7 +95,8 @@
                         },
                         "required": [
                             "target_id"
-                        ]
+                        ],
+                        "title": "Entity reference"
                     },
                     "minItems": 1,
                     "maxItems": 1
@@ -111,7 +116,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Created"
                     },
                     "maxItems": 1
                 },
@@ -149,7 +155,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Text (plain, long)"
                     },
                     "default": [
                         {
@@ -171,7 +178,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Boolean"
                     },
                     "default": [
                         {
@@ -194,7 +202,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Text (plain)"
                     },
                     "minItems": 1,
                     "maxItems": 1
@@ -216,7 +225,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Text (formatted, long)"
                     },
                     "maxItems": 1
                 },
@@ -234,7 +244,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Number (integer)"
                     },
                     "default": [
                         {
@@ -277,7 +288,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Last changed"
                     },
                     "maxItems": 1
                 },
@@ -295,7 +307,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Boolean"
                     },
                     "default": [
                         {
@@ -318,7 +331,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Boolean"
                     },
                     "maxItems": 1
                 },
@@ -336,7 +350,8 @@
                         },
                         "required": [
                             "value"
-                        ]
+                        ],
+                        "title": "Boolean"
                     },
                     "maxItems": 1
                 }
@@ -394,7 +409,8 @@
                                 },
                                 "required": [
                                     "value"
-                                ]
+                                ],
+                                "title": "Text (formatted)"
                             },
                             "maxItems": 1
                         }
@@ -546,9 +562,6 @@
                     }
                 ],
                 "responses": {
-                    "201": {
-                        "description": "Entity deleted"
-                    },
                     "400": {
                         "description": "Bad request",
                         "schema": {
@@ -572,6 +585,9 @@
                                 }
                             }
                         }
+                    },
+                    "204": {
+                        "description": "Entity deleted"
                     }
                 },
                 "summary": "Delete a Taxonomy term",

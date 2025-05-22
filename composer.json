@@ -3,7 +3,7 @@
     "type": "drupal-module",
     "description": "OpenAPI support for the REST module.",
     "require": {
-        "drupal/schemata": "^1.0@beta",
+        "drupal/schemata": "^1",
         "drupal/openapi": "^2"
     },
     "require-dev": {
