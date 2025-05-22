@@ -2,6 +2,7 @@
     "name": "drupal/openapi_rest",
     "type": "drupal-module",
     "description": "OpenAPI support for the REST module.",
+    "license": "GPL-2.0-or-later",
     "require": {
         "drupal/schemata": "^1",
         "drupal/openapi": "^2"
