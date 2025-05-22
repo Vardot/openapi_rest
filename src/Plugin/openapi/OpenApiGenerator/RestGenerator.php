@@ -462,7 +462,7 @@ class RestGenerator extends OpenApiGeneratorBase {
    * {@inheritdoc}
    */
   protected function getApiDescription() {
-    return $this->t('The REST API provide by the core REST module.');
+    return $this->t('The REST API provided by the core REST module.');
   }
 
   /**
